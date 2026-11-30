@@ -1,5 +1,12 @@
 # clearinghouse
 
+> [!WARNING]
+> **Deprecated.** Use [livepeer/clearinghouse-batteries](https://github.com/livepeer/clearinghouse-batteries) instead. This repo stays available as a reference for OpenMeter metering and OIDC identity, which Batteries does not include.
+>
+> To improve the payment experience on top of Batteries, see [livepeer-builder-core](https://github.com/NE-Build-Track/livepeer-builder-core) (per-user access and cost reporting), [inference-gateway](https://github.com/NE-Build-Track/inference-gateway) (OpenAI- and Anthropic-compatible billing) and [builder-core-console](https://github.com/NE-Build-Track/builder-core-console) (operator console).
+>
+> Prefer not to run your own clearinghouse? [PymtHouse](https://pymthouse.com) is a hosted option ([source](https://github.com/pymthouse/pymthouse)) and a more complete OpenMeter and OIDC example.
+
 Docker Compose stack for the clearinghouse runtime:
 **identity-webhook → Redpanda → go-livepeer remote signer → OpenMeter/Benthos collector → Konnect metering**.
 
