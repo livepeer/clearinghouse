@@ -45,7 +45,7 @@
     "keys.mjs"
   ],
   "dependencies": {
-    "jose": "^5.9.6"
+    "jose": "^6.3.1"
   },
   "publishConfig": {
     "access": "public"
